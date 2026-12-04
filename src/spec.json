@@ -1,0 +1,595 @@
+{
+  "title": "Progressioni economiche: simulatore e guida",
+  "description": "Gestione annuale delle progressioni economiche per area, con verifica dei parametri, calcolo trasparente dei punteggi e consultazione dei criteri. Dati dimostrativi inventati; importi e maggiorazioni sono contrassegnati «DA VERIFICARE». Strumento di simulazione: fanno fede l’accordo economico annuale sottoscritto e l’atto di approvazione della graduatoria.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "esercizi",
+      "title": "Esercizi annuali",
+      "description": "Panoramica degli esercizi, del loro stato e degli esiti del calcolo. Il nuovo esercizio copia i parametri del precedente, senza i candidati.",
+      "metrics": [
+        {
+          "label": "Esercizio selezionato",
+          "value": "2026"
+        },
+        {
+          "label": "Accordo annuale",
+          "value": "Firmato"
+        },
+        {
+          "label": "Candidati di prova",
+          "value": "12"
+        },
+        {
+          "label": "Controlli bloccanti",
+          "value": "0"
+        }
+      ],
+      "columns": [
+        "Anno",
+        "Stato",
+        "Posti",
+        "Ammessi",
+        "Attribuibili",
+        "Costo annuo stimato"
+      ],
+      "rows": [
+        [
+          "2026",
+          "Graduatoria provvisoria",
+          "4",
+          "8",
+          "4",
+          "€ 3.000"
+        ],
+        [
+          "2027",
+          "Bozza",
+          "0",
+          "0",
+          "0",
+          "€ 0"
+        ],
+        [
+          "2028",
+          "Bozza",
+          "0",
+          "0",
+          "0",
+          "€ 0"
+        ],
+        [
+          "2025",
+          "Archiviato",
+          "3",
+          "7",
+          "3",
+          "€ 2.250"
+        ],
+        [
+          "2024",
+          "Archiviato",
+          "2",
+          "5",
+          "2",
+          "€ 1.500"
+        ],
+        [
+          "2023",
+          "Archiviato",
+          "2",
+          "4",
+          "2",
+          "€ 1.300"
+        ]
+      ],
+      "form": [
+        "Anno",
+        "Stato",
+        "Posti",
+        "Ammessi",
+        "Attribuibili",
+        "Costo annuo stimato"
+      ]
+    },
+    {
+      "id": "parametri-annuali",
+      "title": "Parametri annuali",
+      "description": "Parametri dimostrativi dell’esercizio 2026. Massimali di punteggio e importi devono essere verificati sull’accordo economico annuale; per le maggiorazioni si applica solo quella più alta.",
+      "metrics": [
+        {
+          "label": "Regole di riferimento",
+          "value": "CCI 2026-2028"
+        },
+        {
+          "label": "Decorrenza",
+          "value": "01/01/2026"
+        },
+        {
+          "label": "Importi",
+          "value": "DA VERIFICARE"
+        }
+      ],
+      "columns": [
+        "Area",
+        "Organico",
+        "Aventi titolo",
+        "Posti da accordo",
+        "Risorse stabili",
+        "Importo base"
+      ],
+      "rows": [
+        [
+          "Operatori",
+          "8",
+          "6",
+          "2",
+          "€ 1.100",
+          "€ 550 — DA VERIFICARE"
+        ],
+        [
+          "Operatori esperti",
+          "7",
+          "5",
+          "2",
+          "€ 1.300",
+          "€ 650 — DA VERIFICARE"
+        ],
+        [
+          "Istruttori",
+          "10",
+          "7",
+          "2",
+          "€ 1.500",
+          "€ 750 — DA VERIFICARE"
+        ],
+        [
+          "Funzionari ed EQ",
+          "6",
+          "4",
+          "2",
+          "€ 3.200",
+          "€ 1.600 — DA VERIFICARE"
+        ],
+        [
+          "Maggiorazione articoli 92 e 96",
+          "—",
+          "—",
+          "—",
+          "—",
+          "€ 350 — DA VERIFICARE"
+        ],
+        [
+          "Maggiorazione articoli 102 e 106, Istruttori",
+          "—",
+          "—",
+          "—",
+          "—",
+          "€ 150 — DA VERIFICARE"
+        ],
+        [
+          "Maggiorazione articoli 102 e 106, altre aree",
+          "—",
+          "—",
+          "—",
+          "—",
+          "€ 200 — DA VERIFICARE"
+        ],
+        [
+          "Graduatorie Funzionari con/senza EQ",
+          "Separata: SÌ",
+          "—",
+          "Riparto per maggiori resti",
+          "—",
+          "—"
+        ]
+      ],
+      "form": [
+        "Area",
+        "Organico",
+        "Aventi titolo",
+        "Posti da accordo",
+        "Risorse stabili",
+        "Importo base"
+      ]
+    },
+    {
+      "id": "candidati",
+      "title": "Candidati e ammissione",
+      "description": "Griglia di prova con codici anonimi. L’ammissione richiede servizio al 1° gennaio, nessuna progressione negli ultimi due anni e assenza di sanzioni superiori alla multa nel biennio. Titoli, esperienza e formazione sono valutati al 31 dicembre precedente.",
+      "metrics": [
+        {
+          "label": "Candidati di prova",
+          "value": "12"
+        },
+        {
+          "label": "Ammessi",
+          "value": "8"
+        },
+        {
+          "label": "Non ammessi",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Codice",
+        "Area",
+        "In servizio al 01/01",
+        "Ultima progressione",
+        "Prima assunzione PA",
+        "Sanzione superiore alla multa",
+        "Valutazioni annuali",
+        "Esito e motivo"
+      ],
+      "rows": [
+        [
+          "C01",
+          "Operatori",
+          "SÌ",
+          "15/06/2019",
+          "01/03/2014",
+          "NO",
+          "78, 82, 80",
+          "Ammesso"
+        ],
+        [
+          "C02",
+          "Operatori",
+          "SÌ",
+          "10/02/2025",
+          "01/09/2018",
+          "NO",
+          "85, 84, 86",
+          "Non ammesso: progressione negli ultimi due anni"
+        ],
+        [
+          "C03",
+          "Operatori",
+          "SÌ",
+          "Mai",
+          "12/04/2020",
+          "NO",
+          "70, 74, 76",
+          "Ammesso"
+        ],
+        [
+          "C04",
+          "Operatori esperti",
+          "SÌ",
+          "20/03/2018",
+          "15/01/2012",
+          "NO",
+          "88, 86, 90",
+          "Ammesso"
+        ],
+        [
+          "C05",
+          "Operatori esperti",
+          "NO",
+          "05/01/2019",
+          "10/05/2016",
+          "NO",
+          "80, 79, 82",
+          "Non ammesso: non in servizio al 01/01"
+        ],
+        [
+          "C06",
+          "Operatori esperti",
+          "SÌ",
+          "Mai",
+          "01/06/2021",
+          "SÌ",
+          "76, 80, 78",
+          "Non ammesso: sanzione superiore alla multa nel biennio"
+        ],
+        [
+          "C07",
+          "Istruttori",
+          "SÌ",
+          "03/11/2017",
+          "01/08/2010",
+          "NO",
+          "91, 89, 90",
+          "Ammesso"
+        ],
+        [
+          "C08",
+          "Istruttori",
+          "SÌ",
+          "12/09/2025",
+          "01/02/2017",
+          "NO",
+          "86, 88, 87",
+          "Non ammesso: progressione negli ultimi due anni"
+        ],
+        [
+          "C09",
+          "Istruttori",
+          "SÌ",
+          "Mai",
+          "18/07/2022",
+          "NO",
+          "82, 84, 83",
+          "Ammesso"
+        ],
+        [
+          "C10",
+          "Funzionari ed EQ",
+          "SÌ",
+          "22/04/2018",
+          "01/12/2009",
+          "NO",
+          "94, 92, 93",
+          "Ammesso"
+        ],
+        [
+          "C11",
+          "Funzionari ed EQ",
+          "SÌ",
+          "Mai",
+          "11/03/2020",
+          "NO",
+          "87, 88, 86",
+          "Ammesso"
+        ],
+        [
+          "C12",
+          "Funzionari ed EQ",
+          "SÌ",
+          "01/10/2025",
+          "06/06/2015",
+          "NO",
+          "90, 91, 89",
+          "Non ammesso: progressione negli ultimi due anni"
+        ]
+      ],
+      "form": [
+        "Codice",
+        "Area",
+        "In servizio al 01/01",
+        "Ultima progressione",
+        "Prima assunzione PA",
+        "Sanzione superiore alla multa",
+        "Valutazioni annuali",
+        "Esito e motivo"
+      ]
+    },
+    {
+      "id": "graduatorie",
+      "title": "Graduatorie e calcolo",
+      "description": "Punteggi dimostrativi arrotondati a due decimali. Performance = massimale d’area × media delle tre valutazioni / 100; esperienza rapportata ai mesi più alti tra gli ammessi; titoli entro il tetto d’area; formazione vale 1 punto al raggiungimento della soglia. Un punto di controllo blocca l’approvazione finché l’accordo non è firmato.",
+      "metrics": [
+        {
+          "label": "Controlli bloccanti",
+          "value": "1"
+        },
+        {
+          "label": "Posti massimi",
+          "value": "4"
+        },
+        {
+          "label": "Osservazioni",
+          "value": "10 giorni"
+        }
+      ],
+      "columns": [
+        "Codice e area",
+        "Performance",
+        "Esperienza",
+        "Titoli",
+        "Formazione",
+        "Maggiorazione 5%",
+        "Totale e posizione",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "C01 — Operatori",
+          "48,00",
+          "31,00",
+          "0,75",
+          "1,00",
+          "2,40",
+          "83,15 — 1",
+          "Attribuibile"
+        ],
+        [
+          "C03 — Operatori",
+          "44,00",
+          "30,00",
+          "0,50",
+          "1,00",
+          "2,20",
+          "77,70 — 2",
+          "Ammesso"
+        ],
+        [
+          "C04 — Operatori esperti",
+          "53,00",
+          "30,00",
+          "1,50",
+          "1,00",
+          "2,65",
+          "88,15 — 1",
+          "Attribuibile"
+        ],
+        [
+          "C06 — Operatori esperti",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "Non ammesso: sanzione nel biennio"
+        ],
+        [
+          "C07 — Istruttori",
+          "54,00",
+          "28,00",
+          "3,00",
+          "1,00",
+          "2,70",
+          "88,70 — 1",
+          "Attribuibile"
+        ],
+        [
+          "C09 — Istruttori",
+          "49,80",
+          "30,00",
+          "2,00",
+          "1,00",
+          "2,49",
+          "85,29 — 2",
+          "Ammesso"
+        ],
+        [
+          "C10 — Funzionari ed EQ",
+          "65,10",
+          "21,00",
+          "5,00",
+          "1,00",
+          "3,26",
+          "95,36 — 1",
+          "Attribuibile"
+        ],
+        [
+          "C11 — Funzionari ed EQ",
+          "61,37",
+          "22,00",
+          "3,00",
+          "1,00",
+          "3,07",
+          "90,44 — 2",
+          "Ammesso"
+        ],
+        [
+          "Controllo — accordo",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "Bloccante: verificare firma dell’accordo annuale"
+        ],
+        [
+          "Controllo — parità",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "Nessuna parità irrisolta nei dati dimostrativi"
+        ]
+      ],
+      "form": [
+        "Codice e area",
+        "Performance",
+        "Esperienza",
+        "Titoli",
+        "Formazione",
+        "Maggiorazione 5%",
+        "Totale e posizione",
+        "Esito"
+      ]
+    },
+    {
+      "id": "guida-criteri",
+      "title": "Guida ai criteri",
+      "description": "Sintesi per i dipendenti: requisiti di partecipazione, criteri di calcolo, posti e gestione delle osservazioni. Esempio puramente illustrativo con profilo fittizio.",
+      "metrics": [
+        {
+          "label": "Punteggio complessivo",
+          "value": "100 punti"
+        },
+        {
+          "label": "Valutazioni considerate",
+          "value": "3 anni"
+        },
+        {
+          "label": "Soglia ordinaria formazione",
+          "value": "40 ore"
+        }
+      ],
+      "columns": [
+        "Voce",
+        "Operatori",
+        "Operatori esperti",
+        "Istruttori",
+        "Funzionari ed EQ"
+      ],
+      "rows": [
+        [
+          "Ponderazione performance / esperienza / titoli / formazione",
+          "60 / 38 / 1 / 1",
+          "60 / 37 / 2 / 1",
+          "60 / 35 / 4 / 1",
+          "70 / 22 / 7 / 1"
+        ],
+        [
+          "Tetto titoli",
+          "1",
+          "2",
+          "4",
+          "7"
+        ],
+        [
+          "Requisiti essenziali",
+          "Servizio al 01/01; nessuna progressione nel biennio; nessuna sanzione oltre la multa nel biennio",
+          "Servizio al 01/01; nessuna progressione nel biennio; nessuna sanzione oltre la multa nel biennio",
+          "Servizio al 01/01; nessuna progressione nel biennio; nessuna sanzione oltre la multa nel biennio",
+          "Servizio al 01/01; nessuna progressione nel biennio; nessuna sanzione oltre la multa nel biennio"
+        ],
+        [
+          "Posti disponibili",
+          "Massimo 50% degli aventi titolo, per difetto, e non oltre l’accordo",
+          "Massimo 50% degli aventi titolo, per difetto, e non oltre l’accordo",
+          "Massimo 50% degli aventi titolo, per difetto, e non oltre l’accordo",
+          "Riparto tra gruppi con e senza EQ secondo maggiori resti"
+        ],
+        [
+          "Parità: ordine dei criteri",
+          "Media valutazioni; periodo dall’ultima progressione; anzianità nell’Ente; età; sorteggio",
+          "Media valutazioni; periodo dall’ultima progressione; anzianità nell’Ente; età; sorteggio",
+          "Media valutazioni; periodo dall’ultima progressione; anzianità nell’Ente; età; sorteggio",
+          "Media valutazioni; periodo dall’ultima progressione; anzianità nell’Ente; età; sorteggio"
+        ],
+        [
+          "Esempio di calcolo",
+          "Media 80 × 60 / 100 = 48,00 punti performance",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "Titoli e percorso di studio",
+          "La magistrale assorbe la triennale dello stesso percorso; somma entro il tetto d’area",
+          "La magistrale assorbe la triennale dello stesso percorso; somma entro il tetto d’area",
+          "La magistrale assorbe la triennale dello stesso percorso; somma entro il tetto d’area",
+          "La magistrale assorbe la triennale dello stesso percorso; somma entro il tetto d’area"
+        ],
+        [
+          "Osservazioni",
+          "10 giorni dalla graduatoria provvisoria; esito pubblicato nella graduatoria definitiva",
+          "10 giorni dalla graduatoria provvisoria; esito pubblicato nella graduatoria definitiva",
+          "10 giorni dalla graduatoria provvisoria; esito pubblicato nella graduatoria definitiva",
+          "10 giorni dalla graduatoria provvisoria; esito pubblicato nella graduatoria definitiva"
+        ]
+      ],
+      "form": [
+        "Voce",
+        "Operatori",
+        "Operatori esperti",
+        "Istruttori",
+        "Funzionari ed EQ"
+      ]
+    }
+  ],
+  "layout": "cruscotto",
+  "theme": {
+    "palette": "ardesia",
+    "fonts": "istituzionale"
+  }
+}
